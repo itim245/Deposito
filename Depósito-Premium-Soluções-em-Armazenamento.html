@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depósito Premium - Soluções em Armazenamento</title>
+    <style>
+        /* Reset e Estilos Gerais */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { line-height: 1.6; color: #333; background-color: #f9f9f9; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Cabeçalho */
+        header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #0056b3; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav a:hover { color: #0056b3; }
+        .btn-header { background: #0056b3; color: white; padding: 0.5rem 1rem; border-radius: 5px; }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x600?text=Imagem+de+Deposito'); 
+            background-size: cover; background-position: center; 
+            height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 20px; 
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .btn-cta { background: #ff9800; color: white; padding: 1rem 2rem; font-size: 1.2rem; border-radius: 5px; transition: 0.3s; }
+        .btn-cta:hover { background: #e68900; }
+
+        /* Seção de Produtos */
+        .products { padding: 4rem 5%; text-align: center; }
+        .products h2 { margin-bottom: 2rem; color: #0056b3; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; margin-bottom: 1rem; }
+        .card h3 { margin-bottom: 0.5rem; }
+
+        /* Contato */
+        .contact { background: #0056b3; color: white; padding: 4rem 5%; text-align: center; }
+        .contact form { max-width: 500px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1rem; }
+        input, textarea { padding: 1rem; border: none; border-radius: 5px; }
+        button[type="submit"] { background: #ff9800; color: white; border: none; padding: 1rem; cursor: pointer; font-size: 1rem; border-radius: 5px; }
+
+        /* Rodapé */
+        footer { background: #333; color: white; text-align: center; padding: 1rem; margin-top: auto; }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; } /* Simples hide para mobile neste exemplo */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegação -->
+    <header>
+        <div class="logo">Depósito<span style="color:#ff9800;">Pro</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#contato" class="btn-header">Orçamento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div>
+            <h1>Soluções Inteligentes para seu Depósito</h1>
+            <p>Equipamentos de alta durabilidade e organização otimizada para sua indústria ou comércio.</p>
+            <a href="#contato" class="btn-cta">Solicitar Cotação</a>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="products">
+        <h2>Nossos Produtos</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200?text=Estantes+Metalicas" alt="Estantes">
+                <h3>Estantes Metálicas</h3>
+                <p>Alta capacidade de carga e durabilidade superior.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200?text=Pallets+Plasticos" alt="Pallets">
+                <h3>Pallets Plásticos</h3>
+                <p>Resistentes, fáceis de limpar e ideais para logística.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200?text=Baldes+Industriais" alt="Baldes">
+                <h3>Baldes Industriais</h3>
+                <p>Vários tamanhos para armazenamento de líquidos e grãos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact">
+        <h2>Fale Conosco</h2>
+        <form action="#" method="POST"> <!-- Configure seu backend aqui -->
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea rows="4" placeholder="Mensagem ou Itens desejados"></textarea>
+            <button type="submit">Enviar Solicitação</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2024 DepósitoPro. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
